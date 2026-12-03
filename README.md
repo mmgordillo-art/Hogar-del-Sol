@@ -1,5 +1,5 @@
 # Desarrollo Web Hogar-del-Sol
-## Melanie Mariamne Gordillo Lozano 
+## Melanie Gordillo Lozano 
 
 Este desarrollo web contiene el HTML, css, js y las imágenes que corresponden a la tienda online de Hogar del Sol que son productos de decoración para el hogar. 
 
