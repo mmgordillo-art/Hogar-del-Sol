@@ -1,0 +1,120 @@
+<!--===============================================================-->
+<!--=======MELANIE MARIAMNE GORDILLO LOZANO=======-->
+<!--======================ENTREGABLE 4 Y 5=========================-->
+<!--===============================================================-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<!--Meta Datos-->
+  <meta charset="UTF-8">
+  <meta name="description" content="Este desarrollo web contiene un carro de compras para decoracion del hogar">
+  <meta name="author" content="Melanie Gordillo">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!--Titulo de la página-->
+<title>Hogar del Sol</title>
+<!--Enlaces para las apis y tipografias-->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=IM+Fell+French+Canon+SC&family=Pacifico&family=Tenor+Sans&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=IM+Fell+French+Canon+SC&family=Manrope:wght@200..800&family=Pacifico&family=Tenor+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<!--=====================INICIO DE BODY=============================-->
+<body>
+ <!-- Encabezado / navegación principal -->
+  <header class="site-header" id="Hogar del Sol">
+    <a class="site-logo" href="#Hogar del Sol" aria-label="Ir al inicio">Hogar del <span>Sol</span></a>
+
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a class="main-nav__link" href="#Hogar del Sol">Inicio</a>
+      <a class="main-nav__link" href="#galeria">Productos</a>
+      <a class="main-nav__link" href="#contacto">Contacto</a>
+    </nav>
+
+
+    <!-- Botón del menú para pantallas pequeñas -->
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="menu-toggle__line"></span>
+      <span class="menu-toggle__line"></span>
+    </button>
+  </header>
+
+
+  <!-- Menú desplegable móvil. En escritorio se utiliza la navegación superior. -->
+  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+    <a href="#DEL SOL">Inicio</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- SECCION PRINCIPAL -->
+
+  <!-- El hero va a ser un carrusel de imagenes -->
+
+   <main id="inicio-hero">
+<!-- INICIO DE LA SECCION DEL CARRUSEL-->
+
+    <section id="Galeria" class="carousel-section container">
+      <h2>Galeria Mexicana</h2>
+
+
+
+
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="carouselTrack">
+            <!-- imagen 1 del carrusel -->
+          <div class="carousel-slide">
+            <img src="img/hero1.jpg" alt="Rincones Bonitos">
+            <p class="carousel-caption">            Dale vida a tus espacios.          </p>
+          </div>
+
+        <!-- imagen 2 del carrusel -->
+          <div class="carousel-slide">
+            <img src="img/hero2.png" alt="Luz y Calidez">
+            <p class="carousel-caption">            La calidez también se siente.          </p>
+          </div>
+
+          <!-- imagen 3 del carrusel -->
+          <div class="carousel-slide">
+            <img src="img/hero31.jpg" alt="Detalles del Hogar">
+            <p class="carousel-caption">            Cada objeto tiene su lugar especial.           </p>
+          </div>
+
+
+        </div>
+
+
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-number">+ 300 MIL</div>
+            <div class="stat-label"> VENTAS A NIVEL NACIONAL </div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">+ 200 MIL</div>
+            <div class="stat-label"> CLIENTES SATISFECHOS </div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">+ 400 MIL</div>
+            <div class="stat-label">VISITAS EN NUESTRA PÁGINA WEB</div>
+          </div>
+        </div>
+      </div>
+
+
+        <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
+        <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
+
+
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </section>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+
+
+
+</html>
